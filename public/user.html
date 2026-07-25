@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User List</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f4f4f9;
+    }
+    h2 {
+      text-align: center;
+      color: #2B1664;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      margin-top: 20px;
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #ccc;
+      text-align: left;
+    }
+    th {
+      background-color: #2B1664;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Registered Student List</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Department</th>
+        <th>ID No</th>
+        <th>Session</th>
+        <th>Email</th>
+        <th>Mobile</th>
+      </tr>
+    </thead>
+    <tbody id="userData"></tbody>
+  </table>
+
+  <script>
+    fetch('/info')
+      .then(res => res.json())
+      .then(data => {
+        let rows = '';
+        data.forEach(user => {
+          rows += `
+            <tr>
+              <td>${user.id}</td>
+              <td>${user.firstname}</td>
+              <td>${user.lastname}</td>
+              <td>${user.department}</td>
+              <td>${user.idno}</td>
+              <td>${user.session}</td>
+              <td>${user.email}</td>
+              <td>${user.mobile_no}</td>
+            </tr>
+          `;
+        });
+        document.getElementById('userData').innerHTML = rows;
+      })
+      .catch(err => console.error(err));
+  </script>
+
+</body>
+</html>

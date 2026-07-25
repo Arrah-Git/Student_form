@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create New Account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1 id="heading" class="text-center">Form <span style="color: #2B1664;">Design</span></h1>
+    <div class="margin-auto">
+      <div class="container">
+        <h1><span class="green-text">Create</span> <span class="normal-text">Profile</span></h1>
+
+        <!-- Form tag for database connection -->
+        <form action="/addstudent" method="POST">
+
+          <!-- General Information -->
+          <section class="general-information">
+            <h3 class="section-title">General Information</h3>
+            <div class="flex-div">
+              <div class="flex-col-50">
+                <label for="firstname" class="margin-zero">First Name</label>
+                <input type="text" placeholder="Enter First Name" name="firstname" class="input-form" required>
+              </div>
+              <div class="flex-col-50">
+                <label for="lastname" class="margin-zero">Last Name</label>
+                <input type="text" placeholder="Enter Last Name" name="lastname" class="input-form" required>
+              </div>
+            </div>
+
+            <div class="flex-div">
+              <div class="flex-col-50">
+                <label for="department" class="margin-zero">Department</label>
+                <select name="department" id="department" class="input-form" required>
+                  <option value="CSE">CSE</option>
+                  <option value="EEE">EEE</option>
+                  <option value="BBA">BBA</option>
+                  <option value="English">English</option>
+                  <option value="Law">Law</option>
+                  <option value="Pharmacy">Pharmacy</option>
+                  <option value="Civil">Civil</option>
+                  <option value="Sociology">Sociology</option>
+                </select>
+              </div>
+              <div class="flex-col-50">
+                <label for="idno" class="margin-zero">ID No</label>
+                <input type="text" placeholder="Ex-2003008" name="idno" class="input-form" required>
+              </div>
+            </div>
+
+            <div class="flex-div">
+              <div class="flex-col-50">
+                <label for="session" class="margin-zero">Session</label>
+                <input type="text" placeholder="Ex-2020-2021" name="session" class="input-form" required>
+              </div>
+              <div class="flex-col-50">
+                <label for="semester" class="margin-zero">Semester</label>
+                <select name="semester" id="semester" class="input-form" required>
+                  <option value="1st year odd semester">1st year odd semester</option>
+                  <option value="1st year even semester">1st year even semester</option>
+                  <option value="2nd year odd semester">2nd year odd semester</option>
+                  <option value="2nd year even semester">2nd year even semester</option>
+                  <option value="3rd year odd semester">3rd year odd semester</option>
+                  <option value="3rd year even semester">3rd year even semester</option>
+                  <option value="4th year odd semester">4th year odd semester</option>
+                  <option value="4th year even semester">4th year even semester</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="flex-div">
+              <div class="flex-col-50">
+                <label for="bloodgroup" class="margin-zero">Blood Group</label>
+                <input type="text" placeholder="Enter Blood Group" name="bloodgroup" class="input-form" required>
+              </div>
+              <div class="flex-col-50">
+                <label for="dob" class="margin-zero">Date of Birth</label>
+                <input type="date" name="dob" class="input-form" required>
+              </div>
+            </div>
+          </section>
+
+          <!-- Contact Information -->
+          <section class="contact-information">
+            <h3 class="section-title">Contact Information</h3>
+            <label for="mobileno">Mobile No.</label>
+            <input type="tel" class="input-form" id="mobileno" name="mobile_no" placeholder="Enter Phone No." required>
+
+            <label for="email" class="margin-zero">Email</label>
+            <input type="email" name="email" class="input-form" placeholder="Enter your email" id="mail" required>
+            <div id="code"></div>
+          </section>
+
+          <!-- Security Information -->
+          <section class="security-information">
+            <h3 class="section-title">Security Information</h3>
+            <label for="password" class="margin-zero">Password</label>
+            <input type="password" placeholder="Enter strong password" name="password" class="input-form" id="password" required>
+          </section>
+
+          <!-- Address Information -->
+          <section class="address-information">
+            <h3 class="section-title">Address Information</h3>
+            <label for="address" class="margin-zero">Permanent Address</label>
+            <input type="text" placeholder="Enter Permanent Address" class="input-form" name="permanentaddress" id="address" required>
+
+            <label for="present-address" class="margin-zero">Present Address or Hall Name</label>
+            <input type="text" placeholder="Enter Present Address" class="input-form" name="presentaddress" id="present_address" required>
+          </section>
+
+          <button class="button" type="submit" style="margin-top: 20px; cursor: pointer;">Create</button>
+
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
